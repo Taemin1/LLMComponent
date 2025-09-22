@@ -38,7 +38,6 @@ const Title = styled.h1`
 `;
 
 const ChatContainer = styled.div`
-  width: 100%;
   flex: 1;
   overflow-y: auto;
   padding: 24px;
